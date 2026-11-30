@@ -63,10 +63,71 @@ booleanPrime(4)
 
 // 6. Crea una función que reciba dos arrays y devuelva un nuevo array que contenga los elementos comunes entre ambos
 
+let myArray1 = ["avion", "auto", "tren", "moto", "bicicleta"]
+let myArray2 = ["trabajo", "tren", "papeles", "auto", "viaje", "pais", "avion"]
+let myArray3 = []
+
+function arrayElementCommon(array1, array2, array3) {
+    for (let element of array1) {
+        if (array2.includes(element)) {
+            array3.push(element)
+        }
+    }
+    console.log("array uno: " + array1)
+    console.log("array dos: " + array2)
+    console.log("array con elementos repetidos: " + array3)
+}
+
+arrayElementCommon(myArray1, myArray2, myArray3)
+
+
 // 7. Crea una función que reciba un array de números y devuelva la suma de todos los números pares
+
+myArray = [1, 2, 3, 4, 5, 6, 7]
+
+function suma(array) {
+    let resultado = 0
+    for (let numero of array) {
+        if (numero % 2 === 0) {
+            resultado += numero
+        }
+    }
+    console.log("resultado de la suma de toods los elementos del array: " + resultado)
+}
 
 // 8. Crea una función que reciba un array de números y devuelva un nuevo array con cada número elevado al cuadrado
 
+myArray = [2, 4, -3, 0, 5]
+
+function cuadrados(array) {
+    let resultado = []
+    for (let i = 0; i < arr.length; i++) {
+        resultado.push(arr[i] ** 2)
+    }
+    return resultado
+}
+
+console.log(cuadrados(myArray));
+
 // 9. Crea una función que reciba una cadena de texto y devuelva la misma cadena con las palabras en orden inverso
 
+myString = "¡Martes TRECE!"
+
+function invertirPalabras(string) {
+    return string.split(" ").reverse().join(" ")
+}
+
+console.log(invertirPalabras(myString))
+
 // 10. Crea una función que calcule el factorial de un número dado
+
+function factorial(n) {
+    if (n < 0) return undefined
+    let resultado = 1
+    for (let i = 1; i <= n; i++) {
+        resultado *= i
+    }
+    return resultado
+}
+
+console.log(factorial(5))
