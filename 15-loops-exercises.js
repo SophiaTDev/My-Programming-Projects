@@ -23,16 +23,16 @@ for (i = 0; i <= 50; i+= 2) {
 
 let myArray = ["Lautaro", "Ezequiel", "Cocaro", "Gallardo"]
 
-for (let valor of myArray) {
-    console.log(valor)
+for (let value of myArray) {
+    console.log(value)
 }
 
 // 5. Escribe un bucle que cuente el número de vocales en una cadena de texto
 
 let myString = "¡Hola, Lautaro!"
 
-for (let valor of myString) {
-    console.log(valor)
+for (let value of myString) {
+    console.log(value)
 }
 
 // 6. Dado un array de números, usa un bucle para multiplicar todos los números y mostrar el producto
@@ -48,17 +48,17 @@ for (i = 0; i < myNewArray.length; i++)  {
 // 7. Escribe un bucle que imprima la tabla de multiplicar del 5
 
 for (let i = 1; i <= 10; i++) {
-    resultado = 5 * i
-    console.log(`5 x ${i} = ` + resultado);
+    result = 5 * i
+    console.log(`5 x ${i} = ` + result);
 }
 
 // 8. Usa un bucle para invertir una cadena de texto
 
-let resultado = '';
+let result = '';
 
 for (let i = cadena.length - 1; i >= 0; i--) {
-resultado += cadena[i];
-console.log(resultado)
+result += cadena[i];
+console.log(result)
 }
 
 // 9. Usa un bucle para generar los primeros 10 numeros de la secuencia de Fibonacci

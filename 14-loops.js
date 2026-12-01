@@ -8,7 +8,7 @@ for (let i = 0; i < 5; i++) {
 const numbers = [1, 2, 3, 4, 5, 6, 7, 8]
 
 for (let i = 0; i < numbers.length; i++) {
-    console.log(`Elemento: ${numbers[i]}`)
+    console.log(`Element: ${numbers[i]}`)
 }
 
 // while
@@ -41,14 +41,14 @@ do {
 
 myArray = [1, 2, 3, 4]
 
-for (let valor of myArray) {
-    console.log(valor)
+for (let value of myArray) {
+    console.log(value)
 }
 
 mySet = new Set(["Sophia", "Sosa", "SophiaDev", 22, true, "sofiasosa.studios@gmail.com"])
 
-for (let valor of mySet) {
-    console.log(valor)
+for (let value of mySet) {
+    console.log(value)
 }
 
 myMap = new Map([
@@ -57,14 +57,14 @@ myMap = new Map([
     ["age", 16]
 ])
 
-for (let valor of myMap) {
-    console.log(valor)
+for (let value of myMap) {
+    console.log(value)
 }
 
 myString = "Hola, JavaScript"
 
-for (let valor of myString) {
-    console.log(valor)
+for (let value of myString) {
+    console.log(value)
 }
 
 // Buenas Prácticas
