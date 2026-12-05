@@ -10,7 +10,7 @@ suma(3, 5)
 
 let myArray = [1, 2, 3, 4, 5]
 
-function obtenerMayor (array) {
+function obtenerMayor(array) {
     let mayor = array[0]
     for (let num of array) {
         if (num > mayor) mayor = num
@@ -18,18 +18,20 @@ function obtenerMayor (array) {
     return mayor
 }
 
-console.log(obtenerMayor (myArray))
+console.log(obtenerMayor(myArray))
 
 // 3. Crea una función que reciba un string y devuelva el número de vocales que contiene
 
 let myString = "¡Hola, JavaScript!"
 
-function obtenerVocales (string) {
-    for (i = 0; i < string.length; i++) {
-    } return i
+function obtenerNumCaracteres(string) {
+    if (typeof texto !== "string") {
+        throw new Error("El parámetro debe ser una cadena de texto.");
+    }
+    return string.length;
 }
 
-console.log(obtenerVocales (myString))
+console.log(obtenerNumCaracteres(myString))
 
 // 4. Crea una función que reciba un array de strings y devuelva un nuevo array con las strings en mayúsculas
 
@@ -44,7 +46,7 @@ console.log(mayusArray(myArray))
 
 // 5. Crea una función que reciba un número y devuelva true si es primo, y false en caso contrario
 
-function booleanPrime (a) {
+function booleanPrime(a) {
     if (a <= 1) {
         console.log("no es primo: " + false)
         return

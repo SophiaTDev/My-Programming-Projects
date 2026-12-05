@@ -5,7 +5,6 @@ let name = "Sophia"
 let alias = "SophiaDev"
 let email = "sofiasosa.studios@gmail.com"
 
-
 // number
 let age = 22 //example
 let height= 1.65
